@@ -2,12 +2,12 @@
 
 Sou **Analista de Projetos, BI e Engenharia de Dados**, com atuação em gestão de ativos, operações comerciais e melhoria contínua.
 
-- 📊 Construção de dashboards, indicadores e análises gerenciais com **Power BI, DAX, Power Query e SQL**
-- ⚙️ **Engenharia de Dados:** desenvolvimento de pipelines **ETL/ELT**, arquitetura Medallion, integração e modelagem de dados, armazenagem em **Parquet/MinIO**, orquestração de processos com **Prefect** e automação de fluxos com **Python**
-- 🚚 Experiência em logística e gestão de Market Assets: distribuição, estoque, movimentação, armazenagem e disponibilidade operacional
-- 🧭 Governança operacional, auditorias, rastreabilidade de ativos e controle de não conformidades
-- 📈 Gestão de projetos com métodos ágeis, backlog, prioridades, cronogramas e entregas no Jira
-- 💰 Análise comercial e financeira: metas, Market Share, DRE, margens, receitas, despesas e lucratividade
+- 📊 Tradução de dados operacionais e comerciais em indicadores, análises gerenciais e suporte à tomada de decisão
+- ⚙️ **Engenharia de dados:** construção de soluções para integração, tratamento, modelagem e automação de dados ao longo de pipelines de transformação
+- 🚚 Gestão logística de ativos: planejamento da distribuição, controle de estoque e movimentações, disponibilidade operacional e armazenagem
+- 🧭 Governança operacional, auditoria de processos, rastreabilidade de ativos e tratamento de não conformidades
+- 📈 Condução de projetos ágeis: levantamento de requisitos, definição de escopo, priorização, acompanhamento de entregas e gestão de demandas
+- 💰 Análise comercial e financeira: desempenho de metas, participação de mercado, rentabilidade, margens, receitas e despesas
 - 🔄 Melhoria contínua com **Kaizen, Lean Manufacturing e PDCA**
 
 ## Formação
@@ -15,12 +15,13 @@ Sou **Analista de Projetos, BI e Engenharia de Dados**, com atuação em gestão
 - Pós-graduação em Engenharia de Dados — Anhanguera Educacional
 - Bacharelado em Engenharia Civil — Anhanguera Educacional
 
-## Tecnologias e práticas
+## Competências
 
-**Dados e BI:** Power BI, DAX, Power Query, SQL, Python, Pandas, DuckDB e Parquet  
-**Engenharia de dados:** APIs, bancos de dados, pipelines ETL/ELT, MinIO e Prefect  
-**Gestão:** Jira, metodologias ágeis, gestão de projetos, KPIs, CI/CD e automação  
-**Melhoria contínua:** Kaizen, Lean Manufacturing, PDCA e auditorias
+**Análise e inteligência de dados:** modelagem, indicadores de desempenho, análise gerencial e visualização de resultados  
+**Engenharia e automação:** integração de sistemas, pipelines de dados, qualidade de dados e otimização de processos  
+**Gestão logística:** ativos, estoque, movimentação, distribuição, armazenagem e disponibilidade operacional  
+**Gestão de projetos:** planejamento, levantamento de requisitos, priorização, gestão de demandas e governança de entregas  
+**Melhoria contínua:** análise de gargalos, padronização de processos, auditorias e implementação de planos de ação
 
 ---
 
