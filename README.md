@@ -1,14 +1,14 @@
-# Olá, eu sou o Halyf! 👋
+# Olá, eu sou o Halyf! 
 
 Sou **Analista de Projetos, BI e Engenharia de Dados**, com atuação em gestão de ativos, operações comerciais e melhoria contínua.
 
-- 📊 Tradução de dados operacionais e comerciais em indicadores, análises gerenciais e suporte à tomada de decisão
-- ⚙️ **Engenharia de dados:** construção de soluções para integração, tratamento, modelagem e automação de dados ao longo de pipelines de transformação
-- 🚚 Gestão logística de ativos: planejamento da distribuição, controle de estoque e movimentações, disponibilidade operacional e armazenagem
-- 🧭 Governança operacional, auditoria de processos, rastreabilidade de ativos e tratamento de não conformidades
-- 📈 Condução de projetos ágeis: levantamento de requisitos, definição de escopo, priorização, acompanhamento de entregas e gestão de demandas
-- 💰 Análise comercial e financeira: desempenho de metas, participação de mercado, rentabilidade, margens, receitas e despesas
-- 🔄 Melhoria contínua com **Kaizen, Lean Manufacturing e PDCA**
+- Tradução de dados operacionais e comerciais em indicadores, análises gerenciais e suporte à tomada de decisão
+- Engenharia de dados: construção de soluções para integração, tratamento, modelagem e automação de dados ao longo de pipelines de transformação
+- Gestão logística de ativos: planejamento da distribuição, controle de estoque e movimentações, disponibilidade operacional e armazenagem
+- Governança operacional, auditoria de processos, rastreabilidade de ativos e tratamento de não conformidades
+- Condução de projetos ágeis: levantamento de requisitos, definição de escopo, priorização, acompanhamento de entregas e gestão de demandas
+- Análise comercial e financeira: desempenho de metas, participação de mercado, rentabilidade, margens, receitas e despesas
+- Melhoria contínua com **Kaizen, Lean Manufacturing e PDCA**
 
 ## Formação
 
