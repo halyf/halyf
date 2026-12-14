@@ -3,7 +3,7 @@
 Sou **Analista de Projetos, BI e Engenharia de Dados**, com atuação em gestão de ativos, operações comerciais e melhoria contínua.
 
 - 📊 Construção de dashboards, indicadores e análises gerenciais com **Power BI, DAX, Power Query e SQL**
-- ⚙️ Desenvolvimento de pipelines **ETL/ELT**, integrações entre sistemas e automação de processos com **Python**
+- ⚙️ **Engenharia de Dados:** desenvolvimento de pipelines **ETL/ELT**, arquitetura Medallion, integração e modelagem de dados, armazenagem em **Parquet/MinIO**, orquestração de processos com **Prefect** e automação de fluxos com **Python**
 - 🚚 Experiência em logística e gestão de Market Assets: distribuição, estoque, movimentação, armazenagem e disponibilidade operacional
 - 🧭 Governança operacional, auditorias, rastreabilidade de ativos e controle de não conformidades
 - 📈 Gestão de projetos com métodos ágeis, backlog, prioridades, cronogramas e entregas no Jira
