@@ -1,23 +1,27 @@
 # Olá, eu sou o Halyf! 👋
 
-Profissional de **dados e tecnologia**, com foco em transformar operações em soluções práticas de engenharia de dados, automação e inteligência analítica.
+Sou **Analista de Projetos, BI e Engenharia de Dados**, com atuação em gestão de ativos, operações comerciais e melhoria contínua.
 
-- 📊 Construção de pipelines de dados com arquitetura **Medallion** usando Python, SQL e DuckDB
-- 🚚 Inteligência logística e análise operacional com dados de equipamentos, transporte e movimentação
-- ⚙️ Processamento e armazenamento de dados em Bronze, Silver e Gold com MinIO e Parquet
-- 🤖 Orquestração de fluxos e automação de processos com Prefect
-- 📈 Desenvolvimento de dashboards e indicadores para apoiar decisões operacionais
+- 📊 Construção de dashboards, indicadores e análises gerenciais com **Power BI, DAX, Power Query e SQL**
+- ⚙️ Desenvolvimento de pipelines **ETL/ELT**, integrações entre sistemas e automação de processos com **Python**
+- 🚚 Experiência em logística e gestão de Market Assets: distribuição, estoque, movimentação, armazenagem e disponibilidade operacional
+- 🧭 Governança operacional, auditorias, rastreabilidade de ativos e controle de não conformidades
+- 📈 Gestão de projetos com métodos ágeis, backlog, prioridades, cronogramas e entregas no Jira
+- 💰 Análise comercial e financeira: metas, Market Share, DRE, margens, receitas, despesas e lucratividade
+- 🔄 Melhoria contínua com **Kaizen, Lean Manufacturing e PDCA**
 
-## Projetos em destaque
+## Formação
 
-- [aofrio-data-lake](https://github.com/halyf/aofrio-data-lake) - Pipeline privado de dados para extração, processamento e análise operacional
-- [loja-acailores](https://github.com/halyf/loja-acailores) - Projeto de desenvolvimento de uma loja
-- [market-dashboard](https://github.com/halyf/market-dashboard) - Dashboard de mercado e análise de dados
-- [nasdaq-backtest](https://github.com/halyf/nasdaq-backtest) - Projeto de backtest e análise de estratégias
+- Pós-graduação em Engenharia de Dados — Anhanguera Educacional
+- Bacharelado em Engenharia Civil — Anhanguera Educacional
 
-## Tecnologias
+## Tecnologias e práticas
 
-**Dados e análise:** Python, SQL, Pandas, DuckDB, Parquet, MinIO  
-**Orquestração:** Prefect  
-**Visualização:** Dashboard web, HTML, CSS e JavaScript  
-**Dados geoespaciais:** GeoJSON
+**Dados e BI:** Power BI, DAX, Power Query, SQL, Python, Pandas, DuckDB e Parquet  
+**Engenharia de dados:** APIs, bancos de dados, pipelines ETL/ELT, MinIO e Prefect  
+**Gestão:** Jira, metodologias ágeis, gestão de projetos, KPIs, CI/CD e automação  
+**Melhoria contínua:** Kaizen, Lean Manufacturing, PDCA e auditorias
+
+---
+
+[LinkedIn](https://www.linkedin.com/in/halyfsoares) · [GitHub](https://github.com/halyf)
